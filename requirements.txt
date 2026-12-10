@@ -1,0 +1,10 @@
+# Core market data & quantitative visualization
+yfinance>=0.2.50
+pandas>=2.1.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+
+# Optional: vnstock (primary VN market data provider, hosted outside PyPI)
+# Install separately if you want direct VCI/TCBS feeds:
+#   pip install -U --extra-index-url https://vnstocks.com/api/packages vnstock
+

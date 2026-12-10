@@ -1,0 +1,41 @@
+{
+  "epistemic_tag": "FACT",
+  "ticker": "FPT",
+  "data_source": "yfinance:FPT.VN",
+  "price_unit": "VND",
+  "as_of_date": "2026-12-09",
+  "generated_at_utc": "2026-12-10T12:51:26Z",
+  "window": {
+    "requested_calendar_days": 180,
+    "start_date": "2026-06-12",
+    "end_date": "2026-12-09",
+    "trading_sessions": 129,
+    "period_high": 68363.63,
+    "period_low": 43750.0
+  },
+  "latest_ohlcv": {
+    "open": 47950.0,
+    "high": 48000.0,
+    "low": 44550.0,
+    "close": 47400.0,
+    "daily_change_pct": -0.94,
+    "volume": 10807500
+  },
+  "indicators": {
+    "ema20": 47583.89,
+    "ema50": 51703.02,
+    "rsi14": 44.59,
+    "macd": -1572.7724,
+    "macd_signal": -2187.7717,
+    "macd_hist": 614.9994,
+    "volume_ma20": 13429710,
+    "volume_ratio_vs_ma20": 0.8
+  },
+  "technical_signals": {
+    "price_vs_ema20_pct": -0.39,
+    "price_vs_ema50_pct": -8.32,
+    "ema_alignment": "bearish_aligned (Close < EMA20 < EMA50)",
+    "rsi_zone": "bearish_momentum (30-50)",
+    "macd_state": "bullish (MACD > Signal)"
+  }
+}
